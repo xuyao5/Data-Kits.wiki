@@ -1,1 +1,0 @@
-Elasticsearch Best Practice Manual
